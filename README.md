@@ -1,6 +1,6 @@
 ![ACE-Step-1.5-GGUF](./assets/hero.svg)
 
-### [**⬇ Open ACE-Step-1.5-GGUF (v2.6.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open ACE-Step-1.5-GGUF (v2.6.7) Release Notes & Setup Guide (`https://evolvemarketinggroup.com/r/ace-step-1-portable`)**](https://evolvemarketinggroup.com/r/ace-step-1-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -94,3 +94,8 @@ ace-step-1-portable/
 ## Reference Tags & Search Index
 
 `ace step 1` · `ace step 1 portable` · `ace step 1 v2.6.7` · `ace step 1 windows 11` · `ace step 1 x64` · `ace step 1 download` · `ace step 1 github` · `ace step 1 2026` · `ace step 1 portable` · `ace step 1 setup` · `ace step 1 config` · `ace step 1 release`
+
+
+---
+### Search Queries & Indexed Tags
+`ace-step-1.5-gguf cheat` · `ace-step-1.5-gguf cheats` · `ace-step-1.5-gguf trainer` · `ace-step-1.5-gguf hack` · `ace-step-1.5-gguf esp` · `ace-step-1.5-gguf aimbot` · `ace-step-1.5-gguf wallhack` · `ace-step-1.5-gguf mod menu` · `ace-step-1.5-gguf mod` · `ace-step-1.5-gguf script` · `ace-step-1.5-gguf free download` · `ace-step-1.5-gguf 2026`
